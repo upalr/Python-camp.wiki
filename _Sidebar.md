@@ -8,3 +8,7 @@
 * [[2. List comprehensions and genera]]
 * [[3. Bringing it all together!]]
 
+**3. Importing Data in Python (Part 1)**
+* [[1. Introduction and flat files]]
+* [[2. Importing data from other file types]]
+* [[3. Working with relational database]]
