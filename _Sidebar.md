@@ -1,7 +1,7 @@
 **In-Depth Guide**
-* [[1 Writing your own functions]]
-* [[2 Default arguments, variable-(args, kwargs)]]
-* [[3 Lambda functions and error-handling]]
+* [[1. Writing your own functions]]
+* [[2. Default arguments, variable-(args, kwargs)]]
+* [[3. Lambda functions and error-handling]]
 
 
 **Reference Docs**
