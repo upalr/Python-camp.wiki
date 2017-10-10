@@ -1,10 +1,8 @@
 **In-Depth Guide**
-* [[State Manager|Home]]
-* [[Nested States and Nested Views]]
-* [[Multiple Named Views]]
-* [[URL Routing]]
-* [[The Components]]
-* [[Quick Reference]]
+* [[1 Writing your own functions]]
+* [[2 Default arguments, variable-(args, kwargs)]]
+* [[3 Lambda functions and error-handling]]
+
 
 **Reference Docs**
 * [[API Reference|http://angular-ui.github.io/ui-router/site]]
