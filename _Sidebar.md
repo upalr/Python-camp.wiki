@@ -23,3 +23,4 @@
 * [[2. Tidying data for analysis]]
 * [[3. Combining data for analysis]]
 * [[4. Cleaning data for analysis]]
+* [[5. Case study]]
