@@ -24,3 +24,10 @@
 * [[3. Combining data for analysis]]
 * [[4. Cleaning data for analysis]]
 * [[5. Case study]]
+
+**5. Cleaning Data in Python**
+* [[1. Data ingestion & inspection]]
+* [[2. Exploratory data analysis]]
+* [[3. Time series in pandas]]
+* [[4. Case Study - Sunlight in Austin]]
+
