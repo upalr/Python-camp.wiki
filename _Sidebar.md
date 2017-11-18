@@ -25,7 +25,7 @@
 * [[4. Cleaning data for analysis]]
 * [[5. Case study]]
 
-**5. pandas Foundations**
+**6. pandas Foundations**
 * [[1. Data ingestion & inspection]]
 * [[2. Exploratory data analysis]]**
 * [[3. Time series in pandas]]
