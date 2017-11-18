@@ -18,8 +18,8 @@
 * [[2. Interacting with APIs to import data from the web]]
 * [[3. Diving deep into the Twitter API]]
 
-**5. Cleaning Data in Python**
-* [[1. Exploring your data]]
+**5. Cleaning Data in Python****
+* [[1. Exploring your data]]**
 * [[2. Tidying data for analysis]]
 * [[3. Combining data for analysis]]
 * [[4. Cleaning data for analysis]]
@@ -27,7 +27,7 @@
 
 **5. Cleaning Data in Python**
 * [[1. Data ingestion & inspection]]
-* [[2. Exploratory data analysis]]
+* [[2. Exploratory data analysis]]**
 * [[3. Time series in pandas]]
 * [[4. Case Study - Sunlight in Austin]]
 
