@@ -37,3 +37,10 @@
 * [[3. Rearranging and reshaping data]]
 * [[4. Grouping data(unique)]]
 * [[5. Bringing it all together]]
+
+**8. Introduction to Databases**
+* [[1. Basics of Relational Databases]]
+* [[2. Applying Filtering, Ordering and Grouping to Queries]]**
+* [[3. Advanced SQLAlchemy Queries]]
+* [[4. Creating and Manipulating your own Databases]]
+* [[5. Putting it all together]]
